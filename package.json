@@ -1,0 +1,51 @@
+{
+    "name": "thd-test-n-target",
+    "description": "Generate files and builds",
+    "version": "7.9.0",
+    "engines": {
+    	"node": "^24.11.0"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/one-thd/aape_Target"
+    },
+    "scripts": {
+        "build-local": "webpack --config webpack.config.js --config-name localbuild",
+        "build-localoptimized": "webpack --config webpack.config.js --config-name localoptimized",
+        "build-dev": "webpack --config webpack.config.js --config-name devbuild",
+        "build-stage": "webpack --config webpack.config.js --config-name stagebuild",
+        "build-beta": "webpack --config webpack.config.js --config-name betabuild",
+        "build-prod": "webpack --config webpack.config.js --config-name prodbuild",
+        "build-all": "npm run build-local; npm run build-dev; npm run build-stage; npm run build-beta; npm run build-prod",
+        "test": "vitest run --coverage"
+    },
+    "devDependencies": {
+        "@babel/eslint-parser": "7.24.7",
+        "@babel/polyfill": "7.12.1",
+        "@babel/preset-env": "7.24.7",
+        "@harmony/browserslist-config-homedepot": "0.0.1",
+        "@vitest/coverage-istanbul": "4.1.10",
+        "babel-loader": "9.1.3",
+        "babel-plugin-transform-remove-console": "6.9.4",
+        "base-64": "1.0.0",
+        "clean-webpack-plugin": "4.0.0",
+        "compression-webpack-plugin": "^11.1.0",
+        "core-js": "3.37.1",
+        "eslint": "8.56.0",
+        "eslint-config-airbnb-base": "15.0.0",
+        "eslint-friendly-formatter": "4.0.1",
+        "eslint-plugin-import": "2.29.1",
+        "eslint-webpack-plugin": "4.2.0",
+        "http-server": "14.1.1",
+        "jest-extended": "7.0.0",
+        "jsdom": "26.0.0",
+        "npm-check-updates": "^16.14.20",
+        "requirejs": "2.3.6",
+        "string-replace-loader": "3.1.0",
+        "vitest": "4.1.10",
+        "vitest-sonar-reporter": "3.0.0",
+        "webpack": "5.92.0",
+        "webpack-bundle-analyzer": "4.10.1",
+        "webpack-cli": "5.1.4"
+    }
+}
